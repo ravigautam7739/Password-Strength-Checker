@@ -57,7 +57,7 @@ password-strength-checker
 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/yourusername/password-strength-checker.git
+https://github.com/ravigautam7739/Password-Strength-Checker
 ```
 
 2️⃣ Open the folder
